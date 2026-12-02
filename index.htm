@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>العد التنازلي لليوم المميز ❤️</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 24px; color: #fff; font-family: Tahoma, Arial, sans-serif;
+      background: radial-gradient(circle at top, #49204f 0, #20152f 48%, #100d1c 100%);
+      overflow-x: hidden;
+    }
+    .decorations {
+      position: fixed; inset: 0; overflow: hidden; pointer-events: none;
+      z-index: 0;
+    }
+    .float {
+      position: absolute; bottom: -90px; opacity: .75;
+      animation: floatUp linear infinite;
+      filter: drop-shadow(0 0 10px rgba(255,170,210,.28));
+      user-select: none;
+    }
+    .heart-float { color: #ff8fbd; }
+    .balloon { font-size: 34px; }
+    .heart-float { font-size: 25px; }
+    .doda-float {
+      color: #ffd3e8; font-size: 17px; font-weight: bold;
+      font-family: "Segoe Script", "Brush Script MT", cursive;
+      text-shadow: 0 0 10px rgba(255,130,190,.95);
+      white-space: nowrap;
+    }
+    .f1 { left: 7%; animation-duration: 13s; animation-delay: -2s; }
+    .f2 { left: 19%; animation-duration: 17s; animation-delay: -10s; }
+    .f3 { left: 34%; animation-duration: 15s; animation-delay: -5s; }
+    .f4 { left: 52%; animation-duration: 19s; animation-delay: -13s; }
+    .f5 { left: 68%; animation-duration: 14s; animation-delay: -7s; }
+    .f6 { left: 84%; animation-duration: 18s; animation-delay: -3s; }
+    .f7 { left: 94%; animation-duration: 16s; animation-delay: -11s; }
+    @keyframes floatUp {
+      0% { transform: translateY(0) translateX(0) rotate(-8deg); opacity: 0; }
+      12% { opacity: .75; }
+      50% { transform: translateY(-55vh) translateX(22px) rotate(9deg); }
+      90% { opacity: .65; }
+      100% { transform: translateY(-115vh) translateX(-18px) rotate(-8deg); opacity: 0; }
+    }
+    .card {
+      position: relative; z-index: 1;
+      width: min(760px, 100%); text-align: center; padding: 42px 24px;
+      border: 1px solid rgba(255,255,255,.18); border-radius: 28px;
+      background: rgba(255,255,255,.08); box-shadow: 0 20px 70px rgba(0,0,0,.35);
+      backdrop-filter: blur(10px);
+    }
+    .heart { font-size: 48px; animation: pulse 1.5s infinite; }
+    h1 { font-size: clamp(26px, 5vw, 42px); margin: 14px 0; }
+    .subtitle { color: #ead8ef; font-size: 17px; line-height: 1.8; }
+    .date { color: #ffc5df; font-size: 21px; font-weight: bold; margin: 18px 0 28px; }
+    .timer { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; direction: rtl; }
+    .unit {
+      padding: 22px 8px; border-radius: 18px; background: rgba(255,255,255,.12);
+      border: 1px solid rgba(255,255,255,.13);
+    }
+    .number { display: block; font-size: clamp(30px, 7vw, 54px); font-weight: bold; color: #ffd1e5; font-variant-numeric: tabular-nums; }
+    .label { display: block; margin-top: 8px; color: #ead8ef; font-size: 14px; }
+    .message { margin-top: 30px; color: #f6e9f4; line-height: 1.9; font-size: 16px; }
+    footer { margin-top: 30px; color: #cdb8d1; font-size: 12px; }
+    .signature {
+      display: block; width: fit-content; margin: 22px 12px 8px auto;
+      padding: 7px 18px 9px; color: #fff0f7;
+      font-family: "Segoe Script", "Brush Script MT", cursive;
+      font-size: 38px; font-weight: 700; font-style: italic;
+      transform: rotate(-10deg);
+      border-bottom: 2px solid #ff9bc9;
+      text-shadow: 0 2px 3px rgba(0,0,0,.55), 0 0 16px rgba(255,130,190,.9);
+      background: rgba(255,190,220,.12); border-radius: 12px;
+    }
+    @keyframes pulse { 50% { transform: scale(1.12); } }
+    @media (max-width: 480px) {
+      .card { padding: 32px 15px; }
+      .timer { gap: 7px; }
+      .unit { padding: 17px 4px; }
+      .label { font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="decorations" aria-hidden="true">
+    <span class="float balloon f1">🎈</span>
+    <span class="float heart-float f2">♥</span>
+    <span class="float balloon f3">🎈</span>
+    <span class="float heart-float f4">❤️</span>
+    <span class="float balloon f5">🎈</span>
+    <span class="float heart-float f6">♥</span>
+    <span class="float balloon f7">🎈</span>
+    <span class="float doda-float f4">Doda ♥</span>
+  </div>
+  <main class="card">
+    <div class="heart">❤️</div>
+    <h1>مستنيين اليوم المميز!</h1>
+    <div class="subtitle">كل ثانية بتعدّي بتقرّبنا من يوم جميل</div>
+    <div class="date">5 يناير 2027 🎂</div>
+
+    <section class="timer" aria-label="الوقت المتبقي">
+      <div class="unit"><span class="number" id="days">---</span><span class="label">يوم</span></div>
+      <div class="unit"><span class="number" id="hours">--</span><span class="label">ساعة</span></div>
+      <div class="unit"><span class="number" id="minutes">--</span><span class="label">دقيقة</span></div>
+      <div class="unit"><span class="number" id="seconds">--</span><span class="label">ثانية</span></div>
+    </section>
+
+    <div class="message" id="message">العد التنازلي شغّال... ❤️</div>
+    <div class="signature">Dalia</div>
+    <footer>Designed by Youssef Hussein</footer>
+  </main>
+
+  <script>
+    const target = new Date(2027, 0, 5, 0, 0, 0).getTime();
+    const ids = ["days", "hours", "minutes", "seconds"];
+    function updateCountdown() {
+      let remaining = target - Date.now();
+      if (remaining <= 0) {
+        ids.forEach(id => document.getElementById(id).textContent = "0");
+        document.getElementById("message").innerHTML = "النهارده اليوم المنتظر! كل سنة وهو/هي طيب/ة ❤️🎂";
+        return;
+      }
+      const values = [
+        Math.floor(remaining / 86400000),
+        Math.floor((remaining % 86400000) / 3600000),
+        Math.floor((remaining % 3600000) / 60000),
+        Math.floor((remaining % 60000) / 1000)
+      ];
+      ids.forEach((id, i) => document.getElementById(id).textContent = values[i]);
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>
+```[cite: 1]
